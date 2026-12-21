@@ -65,7 +65,7 @@
     "base-64": "^1.0.0",
     "bcrypt": "^6.0.0",
     "body-parser": "^2.4.0",
-    "bullmq": "^5.81.5",
+    "bullmq": "^6.9.0",
     "compare-versions": "^6.1.0",
     "connect-busboy": "^1.0.0",
     "cookie-parser": "^1.4.5",
